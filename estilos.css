@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+ 
+body {
+    font-family: sans-serif;
+}
+ 
+/* cabecera */
+.cabecera {
+    background-color: #ffffff;
+    padding: 60px 40px;
+}
+ 
+.cabecera p {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+ 
+.cabecera h1 {
+    font-size: 48px;
+    color: #1aa098;
+}
+ 
+/* filas con imagen y texto */
+.fila {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 60px 40px;
+}
+ 
+.texto {
+    width: 50%;
+    padding: 20px;
+}
+ 
+.imagen {
+    width: 50%;
+    padding: 20px;
+}
+ 
+.imagen img {
+    width: 100%;
+    border-radius: 10px;
+}
+ 
+.texto h2 {
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+ 
+.texto h3 {
+    font-size: 36px;
+    font-weight: normal;
+    color: #bbbbbb;
+    margin-bottom: 20px;
+}
+ 
+.texto p {
+    font-size: 14px;
+    color: #999999;
+}
+ 
+/* fondos de cada seccion */
+.s1 { background-color: #F5EEF5; }
+.s2 { background-color: #FAF5F3; }
+.s3 { background-color: #F2F9F8; }
+ 
+/* footer */
+footer {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 60px 40px;
+}
+ 
+.footer-titulo {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+ 
+.footer-cols {
+    display: flex;
+    flex-wrap: wrap;
+}
+ 
+.footer-cols div {
+    width: 25%;
+    padding-right: 20px;
+}
+ 
+.footer-cols h4 {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+ 
+.footer-cols p {
+    font-size: 13px;
+    color: #888888;
+    margin-bottom: 8px;
+}
+ 
+/* tablet */
+@media (max-width: 900px) {
+    .texto, .imagen {
+        width: 100%;
+    }
+ 
+    .fila {
+        flex-direction: column;
+    }
+ 
+    .footer-cols div {
+        width: 50%;
+        margin-bottom: 30px;
+    }
+}
+ 
+/* movil */
+@media (max-width: 600px) {
+    .cabecera {
+        padding: 40px 20px;
+    }
+ 
+    .cabecera h1 {
+        font-size: 32px;
+    }
+ 
+    .fila {
+        padding: 40px 20px;
+    }
+ 
+    .texto h3 {
+        font-size: 26px;
+    }
+ 
+    footer {
+        padding: 40px 20px;
+    }
+}
